@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / React frontend
+node_modules/
+frontend/dist/
+frontend/.env*
+frontend/*.local
+
+# Model artifacts & data live on Hugging Face Hub, not in git
+artifacts/
+*.csv
+*.zip
+*.joblib
+*.pkl
+*.keras
+*.h5
+*.model
+*.safetensors
+
+# Environment / OS
+.env
+.DS_Store
+Thumbs.db
